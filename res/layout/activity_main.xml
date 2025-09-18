@@ -1,0 +1,120 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#ffffff">
+
+    <LinearLayout
+        android:id="@+id/top"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="30dp"
+        android:background="#a344ff" />
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#a344ff"
+        app:title="The Key"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        android:layout_below="@id/top"/>
+
+    <Button
+        android:id="@+id/btn_bluetooth_connect"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:textSize="20sp"
+        android:layout_below="@id/toolbar"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#00009f"
+        android:layout_marginBottom="10dp"
+        android:text="Connect Bluetooth"
+        android:layout_marginRight="15dp"
+        android:layout_marginLeft="15dp"/>
+
+    <ImageView
+        android:id="@+id/image_view"
+        android:layout_width="130dp"
+        android:layout_height="200dp"
+        android:src="@drawable/image_close"
+        android:layout_below="@id/btn_bluetooth_connect"
+        android:layout_centerHorizontal="true"/>
+
+
+    <Button
+        android:id="@+id/open"
+        android:layout_width="wrap_content"
+        android:layout_height="70dp"
+        android:textSize="20sp"
+        android:layout_marginLeft="25dp"
+        android:layout_below="@id/image_view"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#3EBF3E"
+        android:text="Open Door" />
+
+    <Button
+        android:id="@+id/close"
+        android:layout_width="wrap_content"
+        android:layout_height="70dp"
+        android:textSize="20sp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="25dp"
+        android:layout_below="@id/image_view"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#cf0000"
+        android:text="Close Door" />
+
+    <ImageView
+        android:id="@+id/friend_key_img"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/open"
+        android:layout_marginTop="35dp"
+        android:layout_marginLeft="55dp"
+        android:src="@drawable/friends_keys"/>
+
+    <ImageView
+        android:id="@+id/share_key_img"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/close"
+        android:layout_marginTop="35dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="50dp"
+        android:src="@drawable/share_keys"/>
+
+    <Button
+        android:id="@+id/share"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Key Share"
+        android:layout_marginRight="30dp"
+        android:layout_below="@id/share_key_img"
+        android:layout_alignParentRight="true"
+        android:backgroundTint="#a344ff"
+        android:layout_marginTop="10dp"
+        android:textSize="20dp" />
+
+    <Button
+        android:id="@+id/friend_key_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_below="@id/friend_key_img"
+        android:layout_alignParentLeft="true"
+        android:backgroundTint="#a344ff"
+        android:textSize="20dp"
+        android:layout_marginTop="10dp"
+        android:text="friend's key"/>
+
+
+
+
+</RelativeLayout>

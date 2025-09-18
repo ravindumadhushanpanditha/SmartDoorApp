@@ -1,0 +1,75 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#0080bf">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:text="About App"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            android:paddingRight="5dp"
+            android:paddingLeft="10dp"
+            android:paddingTop="20dp"/>
+    </LinearLayout>
+
+    <!-- App Logo -->
+    <ImageView
+        android:id="@+id/app_logo"
+        android:layout_width="100dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/top_bar"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/app_logo" />
+
+    <!-- App Name -->
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/app_logo"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:text="Remote Door App"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Version -->
+    <TextView
+        android:id="@+id/app_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/app_name"
+        android:layout_marginTop="8dp"
+        android:layout_centerHorizontal="true"
+        android:text="Version 1.0" />
+
+    <!-- About Description -->
+    <TextView
+        android:id="@+id/app_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/app_version"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:text="This app allows you to remotely open doors using Bluetooth connectivity with an embedded system. It includes both user and admin panels to manage access."
+        android:textSize="16sp"
+        android:padding="8dp" />
+
+    <!-- Contact Information -->
+    <TextView
+        android:id="@+id/contact_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/app_description"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:text="For support, contact: support@example.com"
+        android:textSize="14sp"
+        android:textColor="@android:color/holo_blue_dark" />
+</RelativeLayout>

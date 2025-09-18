@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".key_sharing">
+
+    <ImageView
+        android:id="@+id/share_image"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true" />
+    <RadioGroup
+        android:id="@+id/radio_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:orientation="horizontal"
+        android:layout_below="@id/share_image"
+        android:layout_centerHorizontal="true">
+        <RadioButton
+            android:id="@+id/whatsapp_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="15dp"
+            android:textSize="20sp"
+            android:paddingRight="15dp"
+            android:background="#00bf00"
+            android:text="WhatsApp" />
+        <RadioButton
+            android:id="@+id/SMSbtn"
+            android:textSize="20sp"
+            android:background="#0060f1"
+            android:paddingRight="15dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SMS"/>
+
+    </RadioGroup>
+
+    <ListView
+        android:id="@+id/list_View"
+        android:layout_below="@id/radio_group"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+
+
+
+
+</RelativeLayout>

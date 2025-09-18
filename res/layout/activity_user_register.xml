@@ -1,0 +1,155 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Top Bar (Fixed) -->
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:background="#a344ff"
+        android:orientation="vertical"
+        android:layout_alignParentTop="true">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_height="60dp"
+            android:paddingRight="10dp"
+            android:paddingTop="10dp"
+            android:textSize="25dp"
+            android:text="Register"
+            android:paddingLeft="15dp"/>
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_bar">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/user_name"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:hint="Name"
+                android:textAlignment="center"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:textSize="20sp"
+                android:layout_marginBottom="20dp" />
+
+            <EditText
+                android:id="@+id/user_email"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@id/user_name"
+                android:hint="Email"
+                android:textAlignment="center"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:textSize="20sp"
+                android:layout_marginBottom="20dp" />
+
+            <EditText
+                android:id="@+id/M_number"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@id/user_email"
+                android:hint="Mobile Number"
+                android:textAlignment="center"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:textSize="20sp"
+                android:layout_marginRight="90dp"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/otp_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="60dp"
+                android:layout_alignParentRight="true"
+                android:layout_below="@id/user_email"
+                android:text="Send OTP"
+                android:textSize="20sp"
+                android:backgroundTint="#a344ff"
+                android:layout_marginBottom="20dp" />
+
+            <EditText
+                android:id="@+id/whatsapp_num"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@id/M_number"
+                android:hint="WhatsApp Number"
+                android:textAlignment="center"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:textSize="20sp"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:id="@+id/startT"
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_below="@id/whatsapp_num"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="40dp"
+                android:padding="5dp"
+                android:text="Start Time"
+                android:textSize="20sp" />
+
+            <TimePicker
+                android:id="@+id/start_time_picker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/startT"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:scaleX="0.7"
+                android:scaleY="0.7"
+                android:timePickerMode="spinner" />
+
+            <TextView
+                android:id="@+id/endT"
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="30dp"
+                android:text="End Time"
+                android:textSize="20sp"
+                android:layout_below="@id/start_time_picker"
+                android:padding="5dp" />
+
+            <TimePicker
+                android:id="@+id/end_time_picker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/endT"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:scaleX="0.7"
+                android:scaleY="0.7"
+                android:timePickerMode="spinner" />
+
+            <Button
+                android:id="@+id/save"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@id/end_time_picker"
+                android:layout_marginTop="40dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginRight="40dp"
+                android:layout_marginBottom="60dp"
+                android:backgroundTint="#a344ff"
+                android:text="Register"
+                android:textSize="20sp"
+                android:padding="8dp" />
+
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>
